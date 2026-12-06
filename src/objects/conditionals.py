@@ -1,15 +1,15 @@
 class Classifier:
     def sign(self, value):
         # Return -1, 0, or 1 based on value.
-        pass
+        return -1 if value < 0 else 0 if value == 0 else 1
 
     def absolute_value(self, value):
         # Return value without its sign.
-        pass
+        return value if value >= 0 else -value
 
     def max_of_two(self, a, b):
         # Return the larger value.
-        pass
+        return a if a > b else b
 
     def grade(self, score):
         # Return A for scores of 90 or more.
@@ -17,14 +17,23 @@ class Classifier:
         # Return C for scores of 70 or more.
         # Return D for scores of 60 or more.
         # Return F for lower scores.
-        pass
+        if score >= 90:
+            return "A"
+        elif score >= 80:
+            return "B"
+        elif score >= 70:
+            return "C"
+        elif score >=60:
+            return "D"
+        elif score < 60:
+            return "F"
 
     def fizz_buzz(self, value):
         # Return FizzBuzz for multiples of 3 and 5.
         # Return Fizz for multiples of 3.
         # Return Buzz for multiples of 5.
         # Return the value otherwise.
-        pass
+        pass 
 
     def classify_temperature(self, temperature):
         # Return cold below 15, warm from 15 to below 25, hot from 25 up.

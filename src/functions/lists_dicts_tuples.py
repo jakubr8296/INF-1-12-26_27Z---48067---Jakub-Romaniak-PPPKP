@@ -1,13 +1,15 @@
 def create_dict(keys, values):
     # Make a dictionary from matching keys and values.
-    pass
+    return dict(zip(keys, values))
 
 
 def get_first_and_last(values):
     # Raise ValueError if values is empty.
+    if not values:
+        raise ValueError("List is empty")
 
     # Return the first and last values.
-    pass
+    return values[0], values[-1]
 
 
 def list_to_tuple(values):

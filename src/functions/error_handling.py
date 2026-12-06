@@ -1,7 +1,7 @@
 def safe_divide(a, b, default=None):
     # Divide a by b.
     # Return the default if b is zero.
-    pass
+    pass 
 
 
 def parse_int(value, default=None):
