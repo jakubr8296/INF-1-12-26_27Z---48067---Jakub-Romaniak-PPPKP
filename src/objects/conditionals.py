@@ -33,21 +33,23 @@ class Classifier:
         # Return Fizz for multiples of 3.
         # Return Buzz for multiples of 5.
         # Return the value otherwise.
-        pass 
+        return "FizzBuzz" if value % 3 == 0 and value % 5 == 0 else "Fizz" if value % 3 == 0 else "Buzz" if value % 5 == 0 else value
 
     def classify_temperature(self, temperature):
         # Return cold below 15, warm from 15 to below 25, hot from 25 up.
-        pass
+        return "cold" if temperature < 15 else "warm" if temperature < 25 else "hot"
 
     def clamp_to_limit(self, value, limit):
         # If value is greater than limit, replace it with limit. Return value.
         # A single if without else - nothing happens when the condition is False.
-        pass
+        if value > limit:
+            value = limit
+        return value
 
     def is_leap_year(self, year):
         # Return True for years divisible by 4, except years divisible by 100 that are not divisible by 400.
         # Use one condition combining and/or/not.
-        pass
+        return year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)
 
     def ticket_price(self, age, is_student):
         # Return 5 for age below 18. Otherwise check is_student inside that branch (nested if):
